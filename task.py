@@ -8,6 +8,7 @@ class Task:
         self.status = status
         Task._id_counter += 1
 
+    
     def __str__(self):
         return f"[{self.id}] {self.title} ({self.status})\n    {self.description}"
 
