@@ -1,5 +1,6 @@
 from task_manager import TaskManager  # Import the TaskManager class
 
+
 def print_menu():
     print("\n--- Task Manager Menu ---")
     print("1. Create a new task")
